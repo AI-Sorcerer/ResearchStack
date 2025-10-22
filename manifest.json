@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ResearchStack",
+  "version": "1.0",
+  "description": "Find focused research content from open and free sources — fast and distraction-free.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.jpg",
+      "48": "icon.jpg",
+      "128": "icon.jpg"
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://export.arxiv.org/*",
+    "https://api.github.com/*",
+    "https://api.openalex.org/*",
+    "https://www.googleapis.com/*"
+  ]
+}
